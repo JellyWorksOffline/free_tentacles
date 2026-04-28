@@ -1,0 +1,16 @@
+SOVEREIGN MODULE LICENSE: SHARKGUARD LAYER 01
+
+Copyright (c) 2026 Jelly Software / Jason Cook
+
+1. GRANT OF LICENSE
+By purchasing this module, the "Syndicate Member" (User) is granted a non-exclusive, non-transferable license to use, modify, and integrate the SharkGuard source code into their own personal or commercial software projects.
+
+2. RESTRICTIONS
+No Redistribution: You may not resell, lease, sublicense, or redistribute the SharkGuard source code as a standalone asset or as part of a code library/template.
+Brand Protection: You may not use the "Jelly Software," "Jelly Syndicate," or "Time Crisis Astrology" trademarks to brand your own products without explicit written consent.
+
+3. NO LIABILITY (THE SHIELD)
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT, OR OTHERWISE, ARISING FROM, OUT OF THE USE OF THE SOFTWARE. YOU ARE RESPONSIBLE FOR YOUR OWN DATA SOVEREIGNTY.
+
+4. ETHICAL USE
+This logic is designed for the protection of privacy and the advancement of sovereign intelligence. Use of this code for illegal surveillance or malicious data destruction is a violation of the "Virtue" of the Jelly Ecosystem.
